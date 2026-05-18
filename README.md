@@ -8,8 +8,6 @@ Currently at **New Era Technology**, serving **Providence Health Plan** — buil
 
 ## 🏗️ What I Build
 
-Most data pipelines get built. Mine get designed to last.
-
 I specialize in **Snowflake-native data systems** and **cloud-scale ELT pipelines** — automated, observable, and built to handle regulated data at scale. At Providence Health Plan, I architected a full medallion-layer pipeline framework managing **5TB+ of healthcare data** across **100+ domain tables**, with Python/Snowpark automation that cut deployment overhead by **60%**.
 
 ---
